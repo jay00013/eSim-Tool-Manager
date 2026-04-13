@@ -1,0 +1,13 @@
+#Normalizing line endings for all files
+* text=auto eol=lf
+
+#explicitly declaring text files
+*.md text
+*.py text
+*.json text
+
+#Declaring binary files
+*.jpg binary
+*.png binary
+*.jpeg binary
+*.gif binary

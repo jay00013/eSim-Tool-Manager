@@ -1,0 +1,227 @@
+{
+    "ghdl":{
+        "description": "VHDL compiler/simulator",
+        "bin": "ghdl",
+        "package_id": "ghdl",
+        "command":{
+            "darwin":{
+                "pm": ["brew"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": ["--cask"]
+            },
+            "linux":{
+                "pm": ["sudo", "apt"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["list"],
+                "version_flag": "--version",
+                "flags": ["-y"]
+            },
+            "windows":{
+                "pm": ["scoop.cmd"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": []
+            }
+        }    
+    },
+    "kicad":{
+        "description": "Electronic schematic and PCB design software",
+        "bin": "kicad-cli",
+        "package_id": "kicad",
+        "command":{
+            "darwin":{
+                "pm": ["brew"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": ["--cask"]
+            },
+            "linux":{
+                "pm": ["sudo", "apt"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["list"],
+                "version_flag": "--version",
+                "flags": ["-y"]
+            },
+            "windows":{
+                "pm": ["scoop.cmd"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": []
+            }
+        }    
+    },
+    "makerchip-app":{
+        "description": "Open-source Verilog/SystemVerilog/TL-Verilog development",
+        "bin": "makerchip",
+        "package_id": "makerchip-app",
+        "command":{
+            "darwin":{
+                "pm": ["pip3"],
+                "install": "install",
+                "check": ["index", "versions"],
+                "version_flag": "show",
+                "flags": []
+            },
+            "linux":{
+                "pm": ["pip3"],
+                "install": "install",
+                "check": ["index", "versions"],
+                "version_flag": "show",
+                "flags": ["--break-system-packages"]
+            },
+            "windows":{
+                "pm": ["pip3"],
+                "install": "install",
+                "check": ["index", "versions"],
+                "version_flag": "show",
+                "flags": []
+            }
+        }    
+    },
+    "ngspice":{
+        "description": "Spice circuit simulator",
+        "bin": "ngspice",
+        "package_id": "ngspice",
+        "command":{
+            "darwin":{
+                "pm": ["brew"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": []
+            },
+            "linux":{
+                "pm": ["sudo", "apt"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["list"],
+                "version_flag": "--version",
+                "flags": ["-y"]
+            },
+            "windows":{
+                "pm": ["scoop.cmd"],
+                "bin": "ngspice_con",
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": []
+            }
+        }    
+    },
+    "openmodelica":{
+        "description": "Open-source Modelica-based modeling and simulation environment intended for industrial and academic usage",
+        "bin": "omc",
+        "package_id": "openmodelica",
+        "command":{
+            "darwin":{
+                "pm": "",
+                "install": "",
+                "update": "",
+                "check": "",
+                "version_flag": "",
+                "flags": []
+            },
+            "linux":{
+                "pm": "",
+                "install": "",
+                "update": "",
+                "check": "",
+                "version_flag": "",
+                "flags": []
+            },
+            "windows":{
+                "pm": ["scoop.cmd"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": []
+            }
+        }    
+    },
+    "sandpiper-saas":{
+        "description": "An MCP server for sandpiper - a TL-Verilog compiler, that outputs SystemVerilog/Verilog ",
+        "bin": "sandpiper",
+        "package_id": "sandpiper-saas",
+        "command":{
+            "darwin":{
+                "pm": ["pip3"],
+                "install": "install",
+                "check": ["index", "versions"],
+                "version_flag": "show",
+                "flags": []
+            },
+            "linux":{
+                "pm": ["pip3"],
+                "install": "install",
+                "check": ["index", "versions"],
+                "version_flag": "show",
+                "flags": ["--break-system-packages"]
+            },
+            "windows":{
+                "pm": ["pip3"],
+                "install": "install",
+                "check": ["index", "versions"],
+                "version_flag": "show",
+                "flags": []
+            }
+        }    
+    },
+    "verilator":{
+        "description": "Open-source SystemVerilog simulator and lint system ",
+        "bin": "verilator",
+        "package_id": "verilator",
+        "command":{
+            "darwin":{
+                "pm": ["brew"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["info"],
+                "version_flag": "--version",
+                "flags": []
+            },
+            "linux":{
+                "pm": ["sudo", "apt"],
+                "install": "install",
+                "update": "update",
+                "upgrade": "upgrade",
+                "check": ["list"],
+                "version_flag": "--version",
+                "flags": ["-y"]
+            },
+            "windows":{
+                "pm": "",
+                "install": "",
+                "update": "",
+                "upgrade": "",
+                "check": [],
+                "version_flag": "",
+                "flags": []
+            }
+        }    
+    }
+}
